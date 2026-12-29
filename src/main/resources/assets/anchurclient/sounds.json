@@ -1,0 +1,23 @@
+{
+  "knife.bknife_draw01": {"sounds": ["anchurclient:knife/bknife_draw01"]},
+  "knife.bknife_draw02": {"sounds": ["anchurclient:knife/bknife_draw02"]},
+  "knife.bknife_look01_a": {"sounds": ["anchurclient:knife/bknife_look01_a"]},
+  "knife.bknife_look01_ab": {"sounds": ["anchurclient:knife/bknife_look01_ab"]},
+  "knife.bknife_look01_b": {"sounds": ["anchurclient:knife/bknife_look01_b"]},
+  "knife.bknife_look02_a": {"sounds": ["anchurclient:knife/bknife_look02_a"]},
+  "knife.bknife_look02_ab": {"sounds": ["anchurclient:knife/bknife_look02_ab"]},
+  "knife.bknife_look02_b": {"sounds": ["anchurclient:knife/bknife_look02_b"]},
+  "knife.bknife_look03_ab": {"sounds": ["anchurclient:knife/bknife_look03_ab"]},
+  "knife.knife_deploy1": {"sounds": ["anchurclient:knife/knife_deploy1"]},
+  "knife.knife_push_attack1_heavy_01": {"sounds": ["anchurclient:knife/knife_push_attack1_heavy_01"]},
+  "knife.knife_push_draw": {"sounds": ["anchurclient:knife/knife_push_draw"]},
+  "knife.knife_push_lookat_end": {"sounds": ["anchurclient:knife/knife_push_lookat_end"]},
+  "knife.knife_push_lookat_start": {"sounds": ["anchurclient:knife/knife_push_lookat_start"]},
+  "knife.knife_slash1": {"sounds": ["anchurclient:knife/knife_slash1"]},
+  "knife.knife_slash2": {"sounds": ["anchurclient:knife/knife_slash2"]},
+  "knife.stilletto_draw_01": {"sounds": ["anchurclient:knife/stilletto_draw_01"]},
+  "knife.stilletto_flip_01": {"sounds": ["anchurclient:knife/stilletto_flip_01"]},
+  "knife.stilletto_flip_02": {"sounds": ["anchurclient:knife/stilletto_flip_02"]},
+  "knife.stilletto_flip_03": {"sounds": ["anchurclient:knife/stilletto_flip_03"]},
+  "knife.stilletto_flip_04": {"sounds": ["anchurclient:knife/stilletto_flip_04"]}
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "anchurclient",
+  "version": "3.4.4",
+  "name": "Anchur Client",
+  "description": "Anchur Client - clean click-GUI client with a pill HUD. Press Right Shift to open.",
+  "authors": [
+    "1zackk"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.anchur.client.AnchurClient"
+    ]
+  },
+  "mixins": [
+    "anchurclient.mixins.json",
+    "anchurclient.fx.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "icon": "assets/anchurclient/textures/gui/icon.png"
+}

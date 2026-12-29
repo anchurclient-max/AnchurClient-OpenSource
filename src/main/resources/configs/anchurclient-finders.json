@@ -1,0 +1,36 @@
+{
+  "sus-chunk-finder": {
+    "kelp": false,
+    "kelp-sensitivity": 3,
+    "cave-vines": false,
+    "cave-vines-sensitivity": 3,
+    "vines": false,
+    "vines-sensitivity": 3,
+    "amethyst": true,
+    "amethyst-sensitivity": 3,
+    "bamboo": false,
+    "bamboo-sensitivity": 3,
+    "bee-nest": false,
+    "bee-nest-sensitivity": 3,
+    "rotated-deepslate": false,
+    "rotated-deepslate-sensitivity": 3,
+    "marker-color": "#50FF0000"
+  },
+  "sus-chunk-finder-v2": {
+    "kelp": true,
+    "kelp-sensitivity": 5,
+    "cave-vines": true,
+    "cave-vines-sensitivity": 5,
+    "vines": false,
+    "vines-sensitivity": 7,
+    "amethyst": true,
+    "amethyst-sensitivity": 3,
+    "bamboo": true,
+    "bamboo-sensitivity": 5,
+    "bee-nest": true,
+    "bee-nest-sensitivity": 10,
+    "rotated-deepslate": false,
+    "rotated-deepslate-sensitivity": 3,
+    "marker-color": "#50FF0000"
+  }
+}

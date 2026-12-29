@@ -1,0 +1,45 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version '1.20.2'
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:intermediary:${project.minecraft_version}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    // The source uses ImGui 1.90.0 and fabric.mod.json declares these as jar-in-jar libraries.
+    def imguiVersion = '1.90.0'
+    [
+        'imgui-java-binding',
+        'imgui-java-lwjgl3',
+        'imgui-java-natives-windows'
+    ].each { artifact ->
+        def dependency = "io.github.spair:${artifact}:${imguiVersion}"
+        modImplementation dependency
+        include dependency
+    }
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}

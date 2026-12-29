@@ -1,0 +1,866 @@
+# Anchur Client changelog. Newest version first. The sender app reads this from inside the jar.
+# Each version starts with "## <version>", then "Added:", "Improved:", "Recoded:" or "Removed:" headings with "- " lines.
+
+## 1.21.3
+Added:
+- Player Finder: Keep marks (how long a mark stays after you leave, 120 minutes by default) and Clear marks
+
+Fixed:
+- Player Finder marks no longer disappear when you fly away, teleport, change region, leave the server or close the game
+
+## 1.21.2
+Improved:
+- Player Finder is more accurate: it works out where they are now, where they arrived and how far their chunks load together, so it keeps up with players who walked away. Stray mobs no longer throw it off
+- Player Finder: animals that only loaded for you, block breaking, opened chests and players you can see pull the mark to the right place
+- Player Finder: the first message and Auto RTP give the best spot instead of the middle of the area
+- Semi Insta Break is now called Speed Mine (its settings and keybind carry over)
+
+Recoded:
+- Chunk Finder V3 is now Chunk Finder and replaces the old one, so it looks for underground bases. The old look (colour, Y level, opacity, grid, tracer), on/off and keybind carry over
+
+Removed:
+- Chunk Finder V3 as a module of its own, and the old Chunk Finder's Min score setting
+
+## 1.21.1
+Added:
+- Semi Insta Break: mines deepslate (or every block) faster, with Speed, Break delay, Blocks, Off looking down and Allow instant break settings
+- Item Glow: Theme colour
+- Chunk Finder V3 (Donut): finds underground bases. It adds up player blocks, dug out rooms with flat floors and ceilings, and lamps and containers the server hides, and leaves out caves, dungeons, mineshafts, strongholds, trial chambers and ancient cities. Proof needed, Below Y and a switch for every sign are in its settings
+
+Improved:
+- The menu's edge fades out with blur like the HUD, without the dark ring around it
+
+Fixed:
+- Item Glow now works on knives, in your hand and in 3rd person
+- Knives in 3rd person sit in the hand the right way round
+
+Removed:
+- Sound Finder
+
+## 1.21.0
+Added:
+- Knife: light around the knife in the colours of its skin, with a Glow slider and a Glow colour choice (Skin or Theme)
+- All chunk finders and Player Finder: Edge setting. Glow is the line of light, Fade out has no line and melts away like the HUD, Line is a plain line
+
+Improved:
+- Knife looks like solid metal: rounded shading, dark corners and carvings, reflections and glints that move as it turns
+- The Anchur logo and name are now at the top of the menu, above Categories. With Moving logo off they stand still there
+
+Fixed:
+- Thin lines through the letters where the moving name fades out
+
+## 1.20.99
+Added:
+- Knife (Visuals): your sword looks like a knife with its own draw, slash and inspect animations. 10 knives, 15 skins, your real arms, sounds and an inspect key (I). Only you see it
+- Jump Effects (Visuals): a glowing ring at your feet and a wave of light through the blocks around you when you jump or land
+- Sound Finder (Donut): marks underground chunks where you can hear someone digging, placing, opening chests or using pistons
+- Self option in Player ESP: also shows it on you in third person, Freelook and Freecam
+- 10 bold fonts: Inter Semibold and Bold (very close to the Apple font), Segoe UI Bold and Black, Arial Bold and Black, Verdana, Tahoma, Trebuchet and Calibri Bold
+- The menu can be moved: hold its title row and drag. Double click the title row to centre it again
+- The logo and "Anchur Client free" glide through the menu's sidebar (Moving logo in the GUI settings)
+
+Improved:
+- New icons in the menu for Visuals, Render, Config and HUD Editor, and the old donut is back
+
+Fixed:
+- Icons in the HUD and menu were too big next to their text
+
+## 1.20.98
+Improved:
+- HUD boxes have no outline any more: the blur, the tint and your theme colour all melt out softly past the edge
+- The logo in the top bar is the shaded Anchur logo in your theme colour with a soft light behind it, without the filled tile
+
+Removed:
+- The dot next to the logo
+
+## 1.20.97
+Improved:
+- The glow around chunk marks (all chunk finders and Player Finder) reaches further and melts away smoothly, with no visible edge where it ends
+
+## 1.20.96
+Added:
+- Smooth HUD text: letters rise in one after another, numbers roll when they change and a light in your theme colour runs along the text (Text animation in the HUD settings)
+- Theme colour slider in the HUD settings: how strongly your theme shows in the HUD boxes
+
+Improved:
+- Your theme is now part of the whole HUD: tinted glass, a coloured edge, coloured icons and units, a filled logo tile and a coloured health bar in Target HUD
+- New solid icons across the HUD, menu, Spotify HUD and notifications
+- KeyBinds rows show a tick or a cross, and notifications show what kind of alert they are
+
+## 1.20.95
+Recoded:
+- The whole menu: categories by name on the left with a highlight that slides between them, and one list of wide module cards with the name, what it does, its key and a switch. Still blurred see-through glass with the soft edge
+- The HUD: one bar with the logo, FPS, ping, server and time, a new KeyBinds card, a new Target HUD (face, health, both hands and armour) and matching Staff, Inventory and Region Map cards
+
+Added:
+- Config, GUI and HUD Editor at the bottom of the menu. HUD Editor slides the menu away so you can move everything
+- Click the key box on a card to bind it without opening its settings
+
+Improved:
+- Smooth animations everywhere: the menu scales and slides in and out, cards slide in one after another, pages slide the way you are going, switches, settings and HUD boxes glide instead of jumping
+- HUD boxes grow in and shrink away, and the bar closes up smoothly when you switch a part off
+
+## 1.20.94
+Improved:
+- Chunk Finder, Chunk Finder V2, Sus Chunk Finder and Sus Chunk V2 have the realistic glow of Player Finder along their edges ("Glow outline" switches it off)
+
+Fixed:
+- The Player Finder glow vanishing along an edge that runs behind you
+
+## 1.20.93
+Recoded:
+- The glow of the Player Finder square and icon behaves like real light: nearly white at the edge, falling off fast, then a long soft haze in your colour that lights the square and the person
+
+## 1.20.92
+Improved:
+- The edge of the Player Finder square glows more and wider, and the square itself is more see-through
+
+## 1.20.91
+Improved:
+- The rounded edge of the Player Finder square glows more
+
+## 1.20.90
+Added:
+- Player Finder icon effects: a glow around the person that breathes, and rings of light running out over the square
+
+Improved:
+- The icon is a darker shade of your Player Finder colour that fades towards the feet, not black
+
+## 1.20.89
+Improved:
+- The flat icon on the Player Finder square is a whole person now
+
+## 1.20.88
+Added:
+- A flat player icon on the Player Finder square
+
+Removed:
+- The 3D player on the Player Finder square
+
+## 1.20.87
+Added:
+- A 3D player icon that turns slowly over the Player Finder square
+
+Improved:
+- The Player Finder square looks like the marks of the other chunk finders: rounded, without the extra white outline
+
+## 1.20.86
+Improved:
+- Player Finder marks a square of 3x3 chunks around the most likely one
+
+## 1.20.85
+Improved:
+- Player Finder marks just one chunk, the most likely one: faint while it is a guess, bright with a white outline once it is surer
+
+Removed:
+- The 9x9 square and the smaller chunks in it
+
+## 1.20.84
+Improved:
+- Player Finder chunks come in different sizes: the likelier, the bigger
+- The 9x9 square is right more often when there are only a few clues
+- The place to fly to next is a green line
+
+Removed:
+- The tags on the Player Finder marks
+
+Fixed:
+- The likely chunks lining up along the edge of the square
+
+## 1.20.83
+Improved:
+- Player Finder always shows one 9x9 chunk square, with the single chunks (16x16 blocks) the player is most likely in lit up inside it
+
+Removed:
+- The huge Player Finder areas, the big circle and the "narrowed down" chat messages
+
+## 1.20.82
+Added:
+- Player Finder Y level setting: the height its chunk marks are drawn at
+
+Improved:
+- Player Bypass is now called Player Finder
+- Chunk Finder, Chunk Finder V2, Sus Chunk Finder and Sus Chunk V2 always use the Rounded style
+
+Removed:
+- Style, Box height and Outline settings of the chunk finders (Rounded does not use them)
+
+## 1.20.81
+Improved:
+- Auto RTP is now in the Player Bypass settings, with its regions, delay and what to do on a find
+
+Removed:
+- The separate Auto RTP module (/artp still works)
+
+## 1.20.80
+Added:
+- Auto RTP module (Donut): sends /rtp for the regions you pick (East, West, EU West, EU Central, Asia, Oceania) until Player Bypass finds somebody, and can disconnect you then
+- /artp start, /artp stop and /artp status
+
+Removed:
+- Player Bypass Auto TP (replaced by Auto RTP)
+
+## 1.20.79
+Improved:
+- Player Bypass always uses its best detection settings: only Colour, Tracer and Auto TP are left in the menu
+
+Removed:
+- Player Bypass status card on the HUD
+- Player Bypass Return survey (it only showed on the card)
+
+Fixed:
+- Player Bypass finding nothing when Min age and Min signs were set too high
+
+## 1.20.78
+Added:
+- Player Bypass Mini chunks: one big square with 9 mini chunks in it, brighter the likelier the player is there, with a percentage and the most likely chunk outlined in white
+
+Improved:
+- Player Bypass follows players who walked on after loading in, instead of marking where they arrived
+- Player Bypass status card and chat show the most likely chunk
+
+## 1.20.77
+Added:
+- Player Bypass module (Donut): the original one, with its own detection, pinpoint, return survey, status card, markers and settings
+
+Removed:
+- Player Finder (replaced by Player Bypass)
+
+## 1.20.76
+Added:
+- Player Finder Pinpoint: narrows a find down to 3x3 chunks, with a flight circle and a "Fly here next" marker that shows where to look
+- Player Finder Status card: finds, pinpoint progress and which way to fly (can be moved like the other HUD parts)
+- Player Finder Return survey tells you when to leave and come back, and counts the mobs that moved while you were gone
+- Player Finder Beam, Server sim distance, TP menu item, TP timeout and Max TPs settings
+
+Improved:
+- Player Finder works right after joining or teleporting: it scans the area you land in for 3 seconds instead of skipping it
+- Player Finder expects the fast entity ids of big servers from the start, and learns them again after a server change
+- Player Finder no longer rules a spot out because of newly spawned monsters, only because of freshly loaded animals
+- Player Finder shows every chunk the player could be in
+- Loaded config codes never change the Auto TP settings
+- Player Finder says so on its card when a server hides mob ids
+
+Fixed:
+- Player Finder found nothing on servers that give you a made up entity id (every mob was ignored)
+
+Removed:
+- Player Finder Player range setting (replaced by Server sim distance)
+
+## 1.20.75
+Added:
+- Player Finder: marks roughly where players you can't see are or just were, with a waypoint, chat message, popup and sound
+- Player Finder finds mobs that were already loaded before you came, and narrows the spot down as you fly around by ruling out freshly loaded chunks
+- Player Finder Packet clues: sounds, block breaking, chests and thrown items that no visible player caused
+- Player Finder Return survey: mobs that never unloaded while you were away
+- Player Finder Auto TP (off by default): sends your TP command until something is found, then stops
+
+Removed:
+- Memory Inspector
+
+## 1.20.74
+Fixed:
+- Sus Chunk V2 no longer treats geodes whose light the server hides as not grown. They count as unknown, don't move or remove marks, and are checked again every few seconds until they can be read
+
+## 1.20.73
+Added:
+- Crystal Optimizer: a crystal you hit disappears at once instead of after your ping, so the next one can go down straight away. Works for your own clicks and Auto Crystal
+- Crystal Optimizer: "Fast place" for holding right click with crystals, and "No miss delay" so a missed click doesn't block the next hit
+
+Recoded:
+- Auto Crystal: only places and breaks exactly what your crosshair is on, with normal clicks. It no longer sends aim packets, and doesn't repeat a click that is still on its way
+- Auto Crystal: breaks a crystal in the tick it appears, and places the next one in the same tick with Crystal Optimizer on. No delay by default
+
+Improved:
+- Auto Crystal also works on bedrock
+
+Removed:
+- Auto Crystal's Rotate setting
+
+## 1.20.72
+Added:
+- Sus Chunk V2: Sus Chunk Finder with the pointless flags removed. It has the same detectors, with its own colour, style, tracer and alerts
+- Sus Chunk V2 only marks geodes where crystals really grew, not every geode in the seed. The crystals a geode generates with don't count
+- Sus Chunk V2 ignores small plant patches, plants that are just as grown everywhere around you, and single full bee nests
+- Sus Chunk V2 drops a mark when a new scan no longer agrees, and starts fresh when you change region
+
+Removed:
+- Base Locator
+
+## 1.20.71
+Removed:
+- The old Base Locator (1x2 tunnels, torches, ladders, signs and rails)
+
+Improved:
+- Chunk Finder V3 is now Base Locator. On/off and the keybind carry over
+- Tunnel Base Finder's "Use other finders" stops at bases the new Base Locator finds
+
+## 1.20.70
+Recoded:
+- Chunk Finder V3: no longer looks for holes. It compares what the server sends with the untouched world from its seed, and marks chunks where rooms were dug out or lamps placed in solid rock
+- Skips trial chambers and ancient cities, and wants twice the evidence near mineshafts
+- Settings: Min dug out, Min lamps, Below Y
+
+## 1.20.69
+Fixed:
+- Staff List: no more alerts every time you change region
+- Staff List: a staff member has to be gone or back for 3 seconds before you are told
+
+## 1.20.68
+Added:
+- Chunk Finder V3: finds the long straight shafts players dig down to a base (1x1, 1x2 or 2x2 with solid rock around them). Marks the chunk, draws the whole shaft, and the alert gives the coordinates of its bottom
+- Settings for it: shortest shaft, how deep it must go, style, colour, tracer and alert
+
+## 1.20.67
+Improved:
+- Chunk Finder V2: only looks for shafts under Y 36 (new Below Y setting; it was 64)
+
+## 1.20.66
+Added:
+- View Model (Visuals): move, rotate and resize your hand and held items. Free move: open chat and drag the hand, right drag rotates, middle drag rolls, scroll resizes, Ctrl + scroll moves it nearer or further
+- Zoom (Visuals): hold C to zoom in, scroll to zoom further. Settings: Zoom key, Hold, Zoom, Smooth, Scroll to zoom, Slower mouse
+- Player Detect: a different alarm sound and a red "Staff nearby" card when the player is staff, also when they are in spectator mode (Staff sound setting)
+Recoded:
+- Memory Inspector: now a chunk finder that marks chunks another player was already keeping loaded, worked out from entity ids. Needs 40 clues close together by default (Minimum clues), with Minimum age and Keep clues settings
+Removed:
+- Memory Inspector: all the mob reaction and mob sound clues
+Fixed:
+- Full Bright: everything is now at full brightness in any light, including with the Darkness effect; it also counts as night vision for shader packs
+## 1.20.65
+Added:
+- Configs: paste config codes - Ctrl+V in the code box or the new Paste code button loads a 5-digit share code or a text code from your clipboard
+- Configs: Copy text code - copies your setup as a text code (no server needed) that anyone can paste into Anchur; your private settings are left out
+- Ctrl+V now pastes into every Anchur text box
+## 1.20.64
+Removed:
+- Activity ESP no longer marks redstone ore (it lights up when you walk on or mine it) - only farm redstone shows
+## 1.20.63
+Added:
+- Activity ESP: "Ignore trial chambers" (on by default) - skips the lit copper bulbs and other redstone that trial chambers generate with
+- Activity ESP: "Recent only" (on by default) - only shows redstone that switched on in the last 20 seconds (Recent time), so levers left on and other redstone that never changes are hidden
+## 1.20.62
+Added:
+- New "Shaded" ESP style (Block, Storage, Hole and Activity ESP): every face filled with thin edges
+- Freecam: "Stick to cam" setting - tracers start at your player's eyes while in freecam
+Improved:
+- Activity ESP now defaults to the green Shaded look with thin tracers
+Fixed:
+- Chunk Finder V2 tracers (and every other tracer) jumping or flickering when the target was near or behind the camera
+## 1.20.61
+Added:
+- Activity ESP (Donut): highlights redstone that is on right now - powered wire, repeaters, comparators, observers, levers, buttons, pressure plates, rails, tripwire, lit lamps and copper bulbs, extended pistons, triggered dispensers, droppers and crafters, powered doors and trapdoors, and touched redstone ore
+- Catches short pulses as the server sends them; switched-off blocks fade out over the Linger time
+- Settings: Colour, Style, Alpha, Line width, Tracers, Linger, Lit furnaces, Range
+## 1.20.60
+Added:
+- Memory Inspector Mob sounds: hears mob sounds only a player causes, even when the mob is behind walls or not loaded for you
+- Shearing, milking, villager trading, leads, saddling, horse taming, mobs put in buckets, zombie villagers cured, allays given items, piglins bartering, armadillos brushed, attack sounds, endermen staring, creepers priming and phantoms swooping
+- Sounds near you or a visible player are ignored
+Improved:
+- Memory Inspector Range goes up to 256 blocks
+## 1.20.59
+Added:
+- Memory Inspector Animals following: animals walking towards where they look (tempted with food by someone)
+- Memory Inspector Mobs hit: a mob knocked back with nobody visible near it; the knockback points back at whoever hit it (fire, lava, falls, drowning, cactus and other spiky blocks are ignored)
+- Memory Inspector Mobs on leads: a mob on a lead whose holder you cannot see
+- Memory Inspector Ridden mounts: a saddled horse, pig or other mount running with no visible rider
+- Memory Inspector Pets: a tamed wolf, cat or parrot following an owner you cannot see
+- Memory Inspector Sheared / name-tagged: a sheep sheared or a mob name-tagged with nobody visible near it
+- A switch for each new clue
+## 1.20.58
+Added:
+- Freelook Smooth camera: glides out of your head when switched on and back into your view when switched off, and turns smoothly with the mouse
+- Freelook Smooth follow: the camera trails your movement softly instead of being locked to you
+- Your own model is hidden while the camera passes through your head
+## 1.20.57
+Fixed:
+- Crash with Memory Inspector on when two mobs stared at the same spot ("duplicate element: Mobs staring")
+- Memory Inspector can no longer crash the game: an error is logged once and it carries on
+## 1.20.56
+Recoded:
+- Memory Inspector is a chunk finder again: it marks the chunks where mobs react to players you cannot see, with a "Chunk found" alert
+Added:
+- Memory Inspector chunk styles back: Style, Roundness, Glow outline, Y level, Box height, Outline and Grid
+Removed:
+- Memory Inspector player boxes and labels
+## 1.20.55
+Recoded:
+- Memory Inspector now finds players you cannot see from how mobs react to them, instead of marking chunks
+Added:
+- Mobs staring: when two or more mobs look at the same empty spot, a player is probably standing there
+- Hostile mobs locked on (arms up, bow drawn, angry wolves and piglins), creepers hissing, angry endermen, ghasts charging and guardian beams at nothing
+- Reactions aimed at you or at anything visible are ignored
+- Player-sized box with a label (distance, reasons, how long ago), tracer and a "Hidden player?" alert
+- Settings: Sensitivity, Range, Keep marks, a switch for each kind of clue, Style, Colour, Opacity, Label, Tracer, Notify
+Removed:
+- Memory Inspector chunk marks (deep chunk sizes) and their Y level, Box height, Outline, Grid and Roundness settings
+## 1.20.54
+Fixed:
+- Staff join / leave pop-ups show real staff names when Name Protect is on
+## 1.20.53
+Fixed:
+- Staff List shows real staff names again when Name Protect is on
+## 1.20.52
+Removed:
+- "Geode y.. ..m" labels floating at seed geodes (the chunk marks stay)
+## 1.20.51
+Fixed:
+- Name Protect now works everywhere Anchur draws text: Target HUD, Staff List, notifications, ESP tags, HUD cards and the menu
+## 1.20.50
+Fixed:
+- Crash when a sign (or other wrapped text) showed a name that Name Protect replaces: text is now wrapped into lines before the name is swapped
+- Geodes finder failing in the real game with "Seed geodes failed" (it only worked in the dev build)
+## 1.20.49
+Added:
+- Motion Blur (Render): smooth motion blur when you move or turn, from Natural Motion Blur's velocity blur. The HUD, menus and your hand stay sharp
+- Motion Blur settings: Strength, Quality (samples), Profile (Uniform or Weighted) and Refresh rate scaling
+## 1.20.48
+Added:
+- Hole ESP (Render): highlights 1x1 and 3x1 holes, shafts with a solid floor and walls on every side, at least Min depth deep (same rules as maxaddon's Hole ESP)
+- Hole ESP settings: 1x1 / 3x1 on or off, Min depth, a colour for each, Style (Box, Filled, Fade, Glow, Solid), Alpha, Fill, Line width, Full height, Tracers and Range
+## 1.20.47
+Improved:
+- Module List Blocks style: uses the same glass and text colours as the other HUD cards and the menu instead of a solid brown fill
+- Staff List: smaller and more compact (tighter rows, smaller heads, slimmer title band, narrower card)
+## 1.20.46
+Added:
+- Module List: new "Blocks" style (now the default): solid theme-coloured blocks stacked like steps, a thin outline tracing the stairs and an accent strip on the outer side
+Improved:
+- Staff List: simpler rows like a tab list: head, name and "Active" after it ("Spectator" for staff in spectator), no coloured rank tags
+## 1.20.45
+Fixed:
+- Region Map, Staff List, Inventory HUD and Target HUD: small text used a shrunk-down bold font or a different weight; it now uses the same font as the other HUD cards
+## 1.20.44
+Added:
+- Region Map: the DonutSMP 9x9 region grid with region numbers and server colours, an arrow showing where you are and look, your region and coordinates, and a legend
+- Staff List: staff online from the tab list (staff stars, ranks like Helper / Mod / Admin, team prefixes) with heads, rank tags, spectators marked, and join / leave alerts
+- Inventory HUD: your inventory as item tiles with counts and durability, optional hotbar row
+- Target HUD: the player you fight or look at, with face, name, animated health bar, distance and gear
+- All four match the other HUD cards (same panel style, title band, opacity, drag and resize)
+## 1.20.43
+Removed:
+- Memory Inspector Player bypass, Auto RTP and Player clues: Memory Inspector is just the deep chunk finder again
+## 1.20.42
+Fixed:
+- Player clues no longer fills the world with chunk areas: Ticking chunks is now off by default (it could not tell your own chunks from other players' on some servers)
+- The other clues (mining, building, sounds, mobs, XP) stay on; Ticking chunks can still be turned on in the settings
+## 1.20.41
+Fixed:
+- Player clues marked lots of ticking-chunk areas for no reason: it now measures how far chunks really run around you instead of trusting the server's simulation distance
+- Ticking-chunk areas that could just be you, that no single spot could explain, or that were one short burst no longer show
+- Waits 30 seconds after joining or teleporting before using ticking chunks, and needs more chunks and changes by default
+## 1.20.40
+Added:
+- Memory Inspector Player clues: finds players you cannot see from what they change in the world
+- Ticking chunks: block changes in chunks too far away to be running because of you mean another player is near; many of them narrow it down to one area
+- Block actions: mining, building, barrels, trapdoors, gates, levers, repeaters, hoeing, stripping logs, explosions (natural changes and repeating farms are ignored)
+- Sounds and breaks: player sounds, chests opened, blocks placed or broken near you, wither / end portal events
+- Mob reactions: creepers swelling, angry endermen, mobs locked on to something you cannot see
+- New entities: XP orbs, fishing hooks and thrown items with no visible owner, dropped blocks
+- Areas show with distance, reasons and how long ago, warn when an area has not moved for minutes (farm or chunk loader?), and can stop Auto RTP
+## 1.20.39
+Recoded:
+- Memory Inspector is back to the 1.20.33 version (deep chunk finder)
+Added:
+- Memory Inspector player bypass: a player only counts after staying in your direct line of sight (Min age, Min signs), so hidden or fake positions are ignored
+- Last-seen markers with box, beam, label (distance and how long ago) and tracer, kept for the Memory time
+- Auto RTP: sends your RTP command, can click teleport-menu items, looks around after each landing and stops when a player is found
+- Deep chunks toggle to turn the chunk marks on or off
+## 1.20.38
+Recoded:
+- Memory Inspector is back to the first version (Misc): diagnostics window with Overview, Chunks, Memory, Cache, Packets and Alerts tabs, live graphs, chunk map, alerts, self-test, packet exclusions and HUD graph
+Removed:
+- Memory Inspector chunk finder parts: Find players, Deep chunks and their mark settings
+
+## 1.20.37
+Removed:
+- Memory Inspector RAM dashboard (Open RAM inspector, RAM monitoring, Refresh interval, Warn at heap)
+
+## 1.20.36
+Added:
+- Memory Inspector RAM dashboard (Open RAM inspector): Overview, Minecraft, JVM and History tabs
+- Minecraft RAM (physical), used / free / allocated / max heap, non-heap, direct buffers, memory pools, GC stats, allocation rate, virtual memory and video memory where the driver reports it
+- Minecraft breakdown: loaded chunks, chunk sections, block states, biomes, light, entities, block entities, rendered sections, textures and the Chunk Finder cache
+- Every value is tagged measured, calculated, estimate or count
+- Live graphs, 1 hour history, warnings for high memory, refresh interval and a monitoring on/off switch
+
+## 1.20.35
+Fixed:
+- Memory Inspector no longer marks loads of chunks in the Nether: lava, water, fire and falling blocks are ignored for Ticking chunks
+- Ticking chunks learns how far the server really runs chunks around you (changes in 3 directions = your own area) and waits 20s after joining a world before marking
+
+## 1.20.34
+Added:
+- Memory Inspector Find players: finds players from world changes, without packets or entities
+- Mining / building: blocks broken or placed away from you are marked (Player mining / Player building with coords)
+- Ticking chunks: anything changing in chunks further than the server's simulation distance from you means a player is near (Player nearby)
+- Player colour, Keep marks (5-300s) and a Deep chunks on/off switch
+
+## 1.20.33
+Fixed:
+- Memory Inspector fills the holes and notches in its marks: enclosed chunks and 1-chunk gaps between marked chunks are marked too
+
+## 1.20.32
+Fixed:
+- Memory Inspector marks no longer have a hole in the middle: chunks are compared with the 9x9 area around them instead of 5x5
+
+## 1.20.31
+Added:
+- Memory Inspector Sensitivity setting (1 to 5): 1 marks only very different chunks, 5 marks small differences too
+Removed:
+- Memory Inspector Size vs nearby setting (replaced by Sensitivity)
+
+## 1.20.30
+Improved:
+- Memory Inspector only looks below Y 0: it compares how much memory each chunk's deep blocks take with the chunks around it
+- Size vs nearby now goes from 1.05x to 3x (default 1.2x)
+Removed:
+- Memory Inspector Re-sent chunks option
+
+## 1.20.29
+Recoded:
+- Memory Inspector is now a chunk finder (Donut): it marks chunks whose data is much bigger than the chunks around them, and chunks the server keeps re-sending
+Added:
+- Memory Inspector settings: Size vs nearby, Re-sent chunks, Style, Roundness, Glow outline, Colour, Y level, Box height, Opacity, Outline, Grid, Tracer, Notify
+Removed:
+- Memory Inspector window, HUD graph and diagnostics settings
+
+## 1.20.28
+Added:
+- Memory Inspector (Misc): read-only diagnostics window with Overview, Chunks, Memory, Cache, Packets and Alerts tabs
+- Live graphs for heap, allocation rate, GC time, loaded chunks and packets in/out
+- Chunk map showing loads, unloads, churn and far chunks around you
+- Alerts for unusual memory, chunk and packet patterns, a self-test, packet exclusions and an optional HUD graph
+
+## 1.20.27
+Improved:
+- Donut icon now matches the other icons (same thin line style)
+
+## 1.20.26
+Improved:
+- Donut icon is bolder
+
+## 1.20.25
+Added:
+- "Anchur menu" switch in the bottom-left of the title screen to go back to the normal Minecraft menu (remembered)
+
+## 1.20.24
+Added:
+- Singleplayer and Multiplayer screens use the animated contour background
+Improved:
+- Title screen buttons are drawn in the client's style: rounded panels, Anchur font, icons and a theme-coloured hover
+- Anchur logo floats smoothly instead of stepping a pixel at a time
+Fixed:
+- Title screen player flickering
+
+## 1.20.23
+Added:
+- Anchur Client logo with the gold V on the title screen, in place of the Minecraft logo
+Improved:
+- Title screen buttons have a new dark look with a theme-coloured edge and hover glow
+Removed:
+- Title screen splash text, version line, copyright line and Meteor addon credits
+
+## 1.20.22
+Fixed:
+- Block ESP no longer cuts big patches of blocks off in a ball around you: touching blocks are joined into bigger boxes so the whole range shows
+
+## 1.20.21
+Added:
+- New title screen: animated contour line background in your theme colours
+- Your player model stands on the right of the title screen: click to hit it, drag to pick it up, let go to throw it
+Improved:
+- Title screen buttons and logo moved to the left
+
+## 1.20.20
+Improved:
+- New Donut icon for the Donut page and its modules
+
+## 1.20.19
+Improved:
+- Custom Sky's description no longer mentions Goobaa
+
+## 1.20.18
+Added:
+- Config sharing works: Share gives a 5-digit code (copied for you) and anyone on Anchur can load it with Load code. Codes last 90 days
+
+## 1.20.17
+Fixed:
+- Freelook scroll zoom (and Freecam scroll speed) didn't work when another mod like Meteor or Litematica took the scroll wheel first
+
+## 1.20.16
+Removed:
+- The Config server box on the Configs page
+
+## 1.20.15
+Added:
+- Aspect Ratio (Visuals): stretched-resolution look, the world drawn as 4:3, 5:4, 3:2, 16:10, 1:1 or a custom shape and stretched to fill your screen; the HUD stays normal; Stretch hand option
+Improved:
+- Anti Trap moved to the Donut page
+Removed:
+- Hole ESP
+
+## 1.20.14
+Added:
+- Freelook: Start distance, Max distance (up to 500 blocks), Zoom speed and Smooth zoom settings for scroll zoom
+Improved:
+- Block / mob picker restyled like the menu: soft glass panel, sliding All / Selected pill, smooth row hovers, animated checkboxes, round colour dots and menu-style buttons
+- Freelook scroll zoom goes much further out and glides to the new distance
+Fixed:
+- Storage ESP's block list only offers storage blocks (chests, barrels, shulkers, spawners...) now
+
+## 1.20.13
+Fixed:
+- Pixelated, stair-stepped lines showing through the menu and HUD glass: the world behind is now copied at twice the detail and always smoothed a little
+
+## 1.20.12
+Fixed:
+- Custom Sky now shows when you look up from under water (it used to switch off in water)
+Improved:
+- Menu open and close sounds are creamy key presses now, like the rest of the menu sounds
+- Chunk Finder V2 and Sus Chunk Finder: their own found sound (a key tap with a rising chime), and the card just says "Chunk found" with the coordinates under it
+
+## 1.20.11
+Fixed:
+- Potato Mode Remove fog: the hazy fog band where the sky meets the land is gone too, and clouds no longer fade out in the distance
+- With Remove fog on, Custom Sky no longer fades far terrain into the sky
+
+## 1.20.10
+Fixed:
+- Configs page: the hover sound played over and over while the mouse was on a button; it now plays once when you move onto a button or slot
+Improved:
+- Configs page: the long note under the code box is gone; it now just says "Enter a 5-digit code"
+
+## 1.20.9
+Added:
+- Configs page in the menu (folder icon at the bottom of the side bar): 5 slots to save, load, rename and remove your whole setup
+- Share codes: Share gives a 5-digit code (copied for you); anyone on Anchur types it in Load code to get that config. Your names, chat macros, seeds and window title are never shared
+- Potato Mode: Remove fog (on by default) clears the distance fog; water, lava, powder snow, Blindness and Darkness fog stay
+
+## 1.20.8
+Added:
+- Storage ESP (Render), from Kryze: highlights chests, trapped chests, ender chests, shulker boxes, barrels, hoppers, dispensers and droppers, furnaces, brewing stands, crafters and spawners. Pick which in Blocks
+- Solid ESP style, from Kryze: only the sides facing you are filled, so the whole box is one even see-through colour with no outline
+Recoded:
+- Block ESP now draws the way Kryze's does: the Solid style, Alpha (0-255), Fill, Line width, Tracers and Range (the top value searches every loaded chunk, top to bottom)
+- Block ESP and Storage ESP draw up to 8192 of the nearest blocks
+Improved:
+- Your old Block ESP (its blocks, range and on/off) carries over to Storage ESP; Block ESP starts on diamond ore and deepslate diamond ore like Kryze
+- Storage boxes sit slightly inside the block, like Kryze
+
+## 1.20.7
+Added:
+- Custom Sky is back in Visuals with the Goobaa skies: Nebula Drift, Amethyst Frost, Event Horizon, Royal Core, Magenta Nova, Synthwave Sunset, Aurora Night, Dreamy Clouds, Blood Moon, Aurora Veil, Silk Waves and Neon Pulse
+- Custom Sky settings: Colours (Original / Theme / Custom), Opacity, Brightness, Speed, Stars, Detail, Shooting stars, Comets, Spaceships, Satellites, Horizon blend, Day / night and Weather
+Improved:
+- Menu side bar: the category icons are white, and the open category sits on a tile in your theme colour
+
+## 1.20.6
+Fixed:
+- Spotify HUD: Album colour washed the whole pill brown/muddy; the pill now stays the normal HUD glass and the album colour only tints the play button and progress
+- Spotify HUD: the progress showed as a grey smudge under the cover; it's now a thin bar along the bottom
+- Album colours are lifted a little so dark covers don't give unreadable controls
+
+## 1.20.5
+Added:
+- Rounded chunks get a glowing outline again: a tight glow hugging the rim (not the old wide halo)
+- "Glow outline" setting in Chunk Finder, Chunk Finder V2, Base Locator and Sus Chunks to turn it off
+
+## 1.20.4
+Fixed:
+- The dark outline around HUD boxes: it was their drop shadow; HUD glass has no shadow now and a softer edge
+Improved:
+- ClickGUI "Blur (menu and HUD)" is one slider for the blur behind the menu and every HUD box, whatever HUD style you use (0 is barely blurred, 5 is heavy)
+- The menu's shadow is much fainter
+
+## 1.20.3
+Improved:
+- The menu and HUD glass is much less blurred: one light pass instead of a heavy creamy blur, so you can see the world behind it
+- ClickGUI "Blur amount" now controls it directly (starts at 1; raise it for more blur)
+
+## 1.20.2
+Fixed:
+- ClickGUI "Panel opacity" did nothing: it now sets how see-through the menu glass is (0 clear, 1 solid)
+- HUD "Background opacity" barely changed anything: it now runs the full range on every HUD box
+- Both start at 0.40, the see-through look you have now
+
+## 1.20.1
+Fixed:
+- Opening a module's settings in the menu made its card (and everything under it) disappear when the settings were taller than the menu
+
+## 1.20.0
+Removed:
+- The light rising from the edge of Rounded chunks; they're now just the flat rounded plate with its rim
+
+## 1.19.9
+Added:
+- Roundness slider for the Rounded chunk style (Chunk Finder, Chunk Finder V2, Base Locator, Sus Chunks): 0 is square, 8 is a circle
+Removed:
+- The glow around the edge of Rounded chunks; they keep a clean rim
+
+## 1.19.8
+Added:
+- Roundness slider for the menu (ClickGUI settings): the window, cards, top bar, search box and rail buttons all follow it
+- Roundness slider for the HUD (HUD settings): caps the corners of every HUD box, Spotify pill included
+Improved:
+- The menu and HUD glass is a lot more see-through, with a darker tint so it still reads well
+- Softer, wider edges on the glass instead of a visible line
+- Cards scrolled half out of the menu fade away instead of showing a hard cut-off line
+- The sample notification shown while moving the HUD is the settled card, not a solid colour block
+Removed:
+- Tab GUI
+
+## 1.19.7
+Recoded:
+- HUD: every info pill is now a two-line badge, the value in bold white with what it is underneath in the accent colour (FPS, ping, time, XYZ, server, armor...)
+- Watermark: the V logo, then "Anchur+" over the client version
+- Spotify HUD: a bigger see-through pill like a phone player, rounded cover, bigger title and controls, the progress as a soft glow; lyrics now sit in their own box underneath
+Added:
+- Tab GUI: the categories on the left of the HUD with a gliding accent highlight; arrow keys pick a category, Right opens its modules, Right or Enter turns one on or off, Left goes back
+- Gradient module list (new default): no boxes, names in a colour wave down the list with the module's mode after it in white
+Improved:
+- The menu and HUD glass is see-through: you can see the blurred world behind it
+- The category name pill in the menu glides between buttons instead of jumping, and uses the menu glass
+
+## 1.19.6
+Improved:
+- Menu text uses the same fonts as the HUD: bold module names and headings, semibold everywhere else, and names stay bright when a module is off
+- The menu window's edge fades out into the world like the HUD's Fade look, with no hard outline
+
+## 1.19.5
+Improved:
+- Menu: the logo at the top of the rail is now the Anchur V logo from the HUD, in your accent colour
+- Menu: the hard outlines on the cards, top bar and rail are gone; their edges fade out softly
+- Menu: a module that's on fills its card with the accent colour
+- The hint bar under the menu uses the same glass as the menu
+
+## 1.19.4
+Recoded:
+- Menu: one dark glass window with an icon rail on the left (logo, a button per category, the selected one a white tile that glides between them, names pop up on hover)
+- Top bar with the section's name and module count, and the search box built into the top right
+- Module cards show the name (white when on, grey when off) and its description, with a gear to open the settings; the key shows on the card once one is set
+Removed:
+- The search bar above the menu, the category text sidebar and the on/off switches on the cards
+
+## 1.19.3
+Recoded:
+- Spotify HUD: a slim player with the cover, "Artist  Title" centred (scrolling when it's long), back / play-pause / skip with a squash-and-pop when play swaps to pause, and a thin progress line
+- HUD lyrics: two lines, the new line types in letter by letter while the old one lifts away; joined into the player as one shape or in their own box
+Added:
+- Lyrics can float in the air around you or be painted on nearby walls and floors (Lyrics: Off / HUD / In the Air / On Walls), with a Lyrics size setting
+- "Connect lyrics" setting, and alerts when Spotify isn't playing or a song has no lyrics
+Removed:
+- The old Now Playing / Island / Minimal styles
+
+## 1.19.2
+Improved:
+- Chunk Scanner is now called Chunk Finder V2 (its settings and keybind carry over)
+
+## 1.19.1
+Improved:
+- Velocity Detector is now called Base Locator (its settings and keybind carry over)
+
+## 1.19.0
+Improved:
+- Rounded chunk marks join up: touching chunks become one shape with no gap or rim between them, only the outside corners are round, and the glow and rising light run along the outside edge only
+Removed:
+- Base Debug V1
+
+## 1.18.9
+Improved:
+- Notifications are smaller (narrower, shorter, smaller text)
+- A new notification starts fully filled with your accent colour, which then shrinks into the bar on the left
+
+## 1.18.8
+Added:
+- "Rounded" chunk style: a plate with big round corners, brighter at the rim, a glowing edge and light rising from it that fades upward
+Recoded:
+- Notifications: the module name in bold with "Toggled on/off" under it; an accent block slides in and shrinks into a thin accent bar on the left, revealing the text
+Improved:
+- Chunk Finder, Chunk Scanner, Base Debug V1, Velocity Detector and Sus Chunk Finder all switch to the Rounded style (the old styles are still in the Style setting)
+
+## 1.18.7
+Added:
+- Swing Animation (Visuals): 13 first-person swing styles (Smooth, Spin, Stab, Chop, Slide, Swirl, Jab, Dip, Wave, Tilted, Tilted Spin, Flip, Sideways) plus Vanilla, with Speed (25-300%) and Strength (25-200%)
+Improved:
+- All menu text, switches, sliders and buttons are about 20% bigger; the window grows a little and keeps the same layout
+
+## 1.18.6
+Recoded:
+- Name Tags: far away a "name  health" pill with armour and held items above it (durability bars and counts); up close it turns into a card with their skin, name, health, a health bar with a trailing damage ghost and their items
+- Name tags use the menu's glass, your accent colour (health bar, your own name) and your text colours
+Added:
+- Name Tags "Close card", "Card distance" and "Through walls" settings
+
+## 1.18.5
+Added:
+- "Menu" HUD style, now the default: every HUD element and notification uses the exact same glass as the menu
+- Menu open and close sounds: a soft glassy chime going up when it opens and down when it closes
+- A very quiet tick when the mouse moves onto a module or category
+Improved:
+- Module cards fly in one after another when you open the menu, pick a category or search
+- The selected category's highlight glides smoothly to the new category
+- The section title slides in when you switch category
+- Turning a module on flashes its card, and enabled cards have a faint accent shine
+- Hovered categories nudge their text slightly to the right
+
+## 1.18.4
+Improved:
+- The menu and search bar are the same frosted glass as the HUD: same tint, soft shadow, edges that melt out
+- Much smoother menu blur: many small passes instead of a few wide ones, so no streaks or blocky ghosts
+- Module cards are see-through glass instead of grey blocks
+- The selected category is a soft accent highlight with an accent bar instead of a solid block
+Removed:
+- The grey haze and coloured glow around the window
+
+## 1.18.3
+Improved:
+- The menu is smaller again: a narrower window, a slimmer sidebar and tighter cards
+- Blurred background: the world behind the menu and search bar is frosted, tinted with your panel colour
+- Blurred outline: the window's edge melts out into the air with a soft accent glow
+- Sidebar categories have icons, with the group names as small headings
+- A section title over the modules shows the category's icon, name and module count (or your search)
+
+## 1.18.2
+Improved:
+- The menu is a lot smaller (70% of its old size)
+- The menu follows your theme: accent colour, panel colour and text colour instead of fixed green
+- Long module names stop before the [bind] instead of running into it
+Fixed:
+- The sidebar can be scrolled when the categories don't all fit
+
+## 1.18.1
+Fixed:
+- The menu and HUD drawing as black boxes (the Hightop font broke text drawing)
+Removed:
+- The Hightop font: the "Anchur Client" title now uses the menu's own bold font
+
+## 1.18.0
+Recoded:
+- Brand new click menu: one big dark window with a soft green glow instead of the floating panels
+- "Anchur Client" title in the Hightop font at the top of the menu
+- Sidebar with the categories under green group names (Main, Visual, Misc), the open one highlighted in green
+- Modules are now cards in two columns, each with its [bind] and an on/off switch
+Added:
+- Search bar above the menu: press "/" to search every module
+- Right click a module to open its settings inside its card
+- Mode settings open a drop-down list
+- Click a module's [bind] to set its key, right click it to clear
+
+## 1.17.1
+Recoded:
+- Light Finder rebuilt to work like Goobaa's Light Debug: shows block light that is brighter than the sky light, from Y -64 up to Max Y
+- Light Finder now draws a box on every lit block, only on the sides facing unlit blocks, dark for low light and bright for high light
+Improved:
+- Light Finder settings: Max Y (-64 to 16), Chunk Radius (1 to 12), Alpha (0 to 255), Custom Color and Color
+- Light Finder uses your theme colour by default
+- Sus Chunk Finder: the World seed for Seed geodes now sits in Sus Chunk Finder itself
+Removed:
+- Light Finder: Edge/Source colours, Min light, Ignore lava and the Caves section
+
+## 1.17.0
+Removed:
+- 32 visual and cosmetic modules: China Hat, Cosmetics, Custom Models, Digital Wings, Emotes, Ambience, Arm Style, Atmosphere, Better Minecraft, Block Outlines, Cape, Color Grading, Creamy Keys, Crosshair, Custom Glint, Custom Sky, FireFly, Glass, Hit Effect, Item Physics, Jump Circle, Jump Circles, Jump Cube, Key Spin, Kill Effect, No Render, Particles, Shader Hands, Shockwaves, Swing Animation, TargetESP, Trails
+- The Cosmetics category
+Improved:
+- Visuals now holds Full Bright, Potato Mode, Swing Speed, Name Tags, Item Glow, Anti Trap, Freelook, Freecam and Skin Protect

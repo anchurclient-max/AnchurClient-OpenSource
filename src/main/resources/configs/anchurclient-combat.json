@@ -1,0 +1,118 @@
+{
+  "aimbot": {
+    "Range": 4.5,
+    "FOV": 90.0,
+    "Speed": 8.0,
+    "Only while clicking": true,
+    "Players": true,
+    "Mobs": false,
+    "Through walls": false
+  },
+  "autoarmor": {
+    "Delay": 2.0,
+    "Only in inventory": false,
+    "Skip low durability": true
+  },
+  "autoclicker": {
+    "Left click": true,
+    "Min CPS": 10.0,
+    "Max CPS": 13.0,
+    "Break blocks": true,
+    "Right click": false,
+    "Right CPS": 12.0
+  },
+  "crystalaura": {
+    "Target range": 10.0,
+    "Players": true,
+    "Mobs": false,
+    "Place": true,
+    "Break": true,
+    "Range": 4.5,
+    "Walls range": 3.0,
+    "Place delay": 50.0,
+    "Break delay": 50.0,
+    "Min enemy damage": 5.0,
+    "Max self damage": 6.0,
+    "Anti suicide": true,
+    "Efficient": true,
+    "Switch": "Silent",
+    "Rotate": true,
+    "Pause while eating": true
+  },
+  "crystalview": {
+    "Size": 1.0,
+    "Y offset": 0.0,
+    "Spin speed": 1.0,
+    "Bounce": 1.0
+  },
+  "hitbox": {
+    "Size": 0.1,
+    "Players": true,
+    "Mobs": true
+  },
+  "holeanchor": {
+    "Max distance": 4.0,
+    "Horizontal speed": 0.3,
+    "Vertical speed": 0.1
+  },
+  "holefiller": {
+    "Range": 4.5,
+    "Only near enemies": true,
+    "Enemy area": 2.0,
+    "Double holes": true,
+    "Blocks per tick": 2.0,
+    "Delay": 2.0,
+    "Rotate": true
+  },
+  "killaura": {
+    "Range": 3.2,
+    "Players": true,
+    "Mobs": false,
+    "Rotation": "Silent",
+    "Turn speed": 12.0,
+    "Timing": "Cooldown",
+    "Min CPS": 9.0,
+    "Max CPS": 12.0,
+    "Through walls": false,
+    "FOV": 360.0,
+    "Weapon only": false
+  },
+  "nomisscooldown": {
+    "Remove cooldown": true,
+    "Cancel attack on miss": false
+  },
+  "offhand": {
+    "Item": "Totem",
+    "Totem health": 14.0,
+    "Crystal danger": true,
+    "Crystal range": 6.0,
+    "Fall danger": true,
+    "Missing armor": true,
+    "Ignore elytra": false,
+    "Sword gapple": true,
+    "Gapple when no totems": true,
+    "Delay": 0.0
+  },
+  "surround": {
+    "Floor": true,
+    "Extend": true,
+    "Corners": false,
+    "Center": false,
+    "Blocks per tick": 4.0,
+    "Disable on Y change": true,
+    "Rotate": true
+  },
+  "triggerbot": {
+    "Players": true,
+    "Mobs": true,
+    "Timing": "Cooldown",
+    "Min CPS": 9.0,
+    "Max CPS": 12.0,
+    "Weapon only": false
+  },
+  "velocity": {
+    "Horizontal": 0.0,
+    "Vertical": 0.0,
+    "Explosions": true
+  }
+}

@@ -1,0 +1,90 @@
+#version 330
+
+// Anchur Motion Blur. Velocity-based camera motion blur adapted from Natural Motion Blur
+// (by Pasi, with IMS212, Romain H and What42Pizza), which is licensed under the LGPL-3.0.
+// Every pixel is projected back to where it was on screen last frame and blurred along that path.
+
+uniform sampler2D MainSampler;
+uniform sampler2D MainDepthSampler;
+
+layout(std140) uniform AnchurMotionBlur {
+    mat4 mvInverse;
+    mat4 projInverse;
+    mat4 prevModelView;
+    mat4 prevProjection;
+    vec3 cameraDelta;
+    vec2 viewRes;
+    float strength;
+    int sampleCount;
+    int blurProfile;
+    int useDepth;
+};
+
+in vec2 texCoord;
+layout(location = 0) out vec4 color;
+
+vec3 reproject(vec3 screenPos) {
+    vec3 ndc      = screenPos * 2.0 - 1.0;
+    vec4 viewPos  = projInverse * vec4(ndc, 1.0);
+    vec3 worldPos = (mvInverse * vec4(viewPos.xyz / viewPos.w, 1.0)).xyz + cameraDelta;
+    vec4 prevClip = prevProjection * (prevModelView * vec4(worldPos, 1.0));
+    return (prevClip.xyz / prevClip.w) * 0.5 + 0.5;
+}
+
+vec2 clampLength(vec2 v) {
+    float lenSq = dot(v, v);
+    return (lenSq > 0.16) ? v * (0.4 * inversesqrt(lenSq)) : v;
+}
+
+float noise(vec2 pos) {
+    return fract(52.9829189 * fract(0.06711056 * pos.x + 0.00583715 * pos.y));
+}
+
+float blackmanSincWeight(float u) {
+    float z = 1.89 * u;
+    float sinc = abs(z) < 0.0001 ? 1.0 : sin(3.141592653589793 * z) / (3.141592653589793 * z);
+    return sinc * (0.42 + 0.5 * cos(3.141592653589793 * u) + 0.08 * cos(6.28318530718 * u));
+}
+
+void main() {
+    if (strength <= 0.0) { color = texture(MainSampler, texCoord); return; }
+    ivec2 texel = ivec2(gl_FragCoord.xy);
+    float depth = texelFetch(MainDepthSampler, texel, 0).x;
+    // very near pixels (the hand) stay sharp
+    if (depth < 0.56) { color = texture(MainSampler, texCoord); return; }
+    float d = depth;
+    d = min(d, texelFetch(MainDepthSampler, texel + ivec2( 1,  0), 0).x);
+    d = min(d, texelFetch(MainDepthSampler, texel + ivec2(-1,  0), 0).x);
+    d = min(d, texelFetch(MainDepthSampler, texel + ivec2( 0,  1), 0).x);
+    d = min(d, texelFetch(MainDepthSampler, texel + ivec2( 0, -1), 0).x);
+    if (useDepth == 0) d = 1.0;
+
+    vec2 velocity = clampLength(texCoord - reproject(vec3(texCoord, d)).xy);
+
+    float speed = length(velocity);
+    int baseSamples = clamp(int(ceil(speed * float(sampleCount))), 4, max(4, sampleCount));
+    bool weighted = blurProfile == 1;
+    int samples = weighted ? clamp(int(ceil(float(baseSamples) * 1.35)), 6, max(6, int(ceil(float(sampleCount) * 1.35)))) : baseSamples;
+
+    vec2 stepv = strength * velocity * (weighted ? 3.64 * 0.96 : 1.0) / float(samples);
+    float centerOffset = -float(samples) * 0.5;
+    vec2 seed = texCoord * viewRes;
+    vec3 sum = vec3(0.0);
+    float total = 0.0;
+    for (int i = 0; i < samples; i++) {
+        float fi = float(i);
+        float offset = fi + centerOffset + noise(seed + vec2(fi, fi * 1.4));
+        vec3 c = texture(MainSampler, texCoord + offset * stepv).rgb;
+        if (weighted) {
+            float w = blackmanSincWeight(offset * 2.0 / float(samples));
+            sum += pow(max(c, vec3(0.0)), vec3(2.2)) * w;
+            total += w;
+        } else {
+            sum += c * c;
+            total += 1.0;
+        }
+    }
+    if (total <= 0.0001) color = texture(MainSampler, texCoord);
+    else if (weighted) color = vec4(pow(clamp(sum / total, vec3(0.0), vec3(1.0)), vec3(1.0 / 2.2)), 1.0);
+    else color = vec4(sqrt(sum / total), 1.0);
+}
